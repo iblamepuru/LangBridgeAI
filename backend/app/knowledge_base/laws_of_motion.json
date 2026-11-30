@@ -1,0 +1,592 @@
+[
+  {
+    "id": "first-law",
+    "title": "Newton’s First Law",
+    "source": "https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia",
+    "terms": [
+      "net external force",
+      "inertia",
+      "constant velocity"
+    ],
+    "lessons": {
+      "en": {
+        "definition": "If the net external force is zero, an object at rest stays at rest and an object in motion keeps the same velocity.",
+        "example": "When a bus brakes, your body tends to keep moving forward until a force changes its motion.",
+        "other_example": "On nearly frictionless ice, a puck keeps gliding while the net force is close to zero.",
+        "follow_up": "If the net force is zero, what happens to a stationary object and a moving object?"
+      },
+      "ta": {
+        "definition": "நிகர வெளி விசை பூஜ்யமாக இருந்தால், ஓய்விலுள்ள பொருள் ஓய்விலேயே இருக்கும். நகரும் பொருள் மாறாத திசைவேகத்தில் நகரும்.",
+        "example": "பேருந்து பிரேக் போடும்போது உடல் சிறிது நேரம் முன்னோக்கி நகரும்.",
+        "other_example": "மிருதுவான பனியில் நிகர விசை மிகக் குறைவாக இருக்கும்போது, ஒரு பொருள் தொடர்ந்து சறுக்கிச் செல்லும்.",
+        "follow_up": "நிகர விசை பூஜ்யமாக இருந்தால் ஓய்விலுள்ள மற்றும் நகரும் பொருளுக்கு என்ன ஆகும்?"
+      },
+      "hi": {
+        "definition": "कुल बाहरी बल शून्य हो तो स्थिर वस्तु स्थिर रहती है और चलती वस्तु का वेग समान रहता है।",
+        "example": "बस के अचानक रुकने पर शरीर कुछ क्षण आगे बढ़ता है।",
+        "other_example": "चिकनी बर्फ पर कुल बल लगभग शून्य हो तो पक लगभग समान वेग से फिसलता है।",
+        "follow_up": "कुल बल शून्य हो तो स्थिर और चलती वस्तु का क्या होगा?"
+      }
+    },
+    "aliases": [
+      "first law",
+      "1st law",
+      "முதல் விதி",
+      "पहला नियम",
+      "pehla niyam",
+      "law of inertia"
+    ],
+    "model": "If the net external force is zero, an object at rest stays at rest and an object in motion keeps the same velocity.",
+    "revision": "Compare a book at rest with a puck gliding at constant velocity.",
+    "rubric": [
+      {
+        "weight": 35,
+        "concept": "An object at rest stays at rest",
+        "pattern": "rest.{0,30}(?:stays?|remains?|rest)|stays? (?:still|stationary)|ஓய்விலேயே|स्थिर रहती|ruki rehti"
+      },
+      {
+        "weight": 35,
+        "concept": "An object keeps its constant velocity",
+        "pattern": "constant velocity|same (?:velocity|speed)|uniform motion|மாறாத திசைவேக|திசைவேகம் மாறாது|वेग समान|समान वेग"
+      },
+      {
+        "weight": 30,
+        "concept": "The net external force is zero",
+        "pattern": "(?:zero|no).{0,18}net (?:external )?force|net (?:external )?force.{0,22}(?:zero|0)|balanced forces|நிகர விசை.{0,12}பூஜ்யம்|कुल (?:बाहरी )?बल.{0,14}शून्य"
+      }
+    ],
+    "misconceptions": [
+      {
+        "label": "Constant motion requires an unbalanced force",
+        "pattern": "(?:force is|forces are) needed to keep moving|net force keeps.{0,20}constant velocity",
+        "conflicts_with": 1
+      }
+    ]
+  },
+  {
+    "id": "second-law",
+    "title": "Newton’s Second Law",
+    "source": "https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system",
+    "terms": [
+      "net force",
+      "mass",
+      "acceleration"
+    ],
+    "lessons": {
+      "en": {
+        "definition": "For an object of constant mass, net force equals mass multiplied by acceleration. Acceleration points in the direction of the net force.",
+        "example": "With the same push, an empty cart accelerates more than a loaded cart.",
+        "other_example": "A harder kick gives the same ball more acceleration during contact.",
+        "follow_up": "How does acceleration change if the same force acts on a heavier trolley?"
+      },
+      "ta": {
+        "definition": "நிறை மாறாத பொருளுக்கு நிகர விசை என்பது நிறை × முடுக்கம். முடுக்கம் நிகர விசையின் திசையில் இருக்கும்.",
+        "example": "ஒரே விசையால் தள்ளும்போது காலி வண்டிக்கு அதிக முடுக்கம் கிடைக்கும்.",
+        "other_example": "ஒரே பந்தை அதிக விசையுடன் உதைத்தால், தொடுதல் நேரத்தில் அதிக முடுக்கம் கிடைக்கும்.",
+        "follow_up": "ஒரே விசை அதிக நிறையுள்ள வண்டியில் செயல்பட்டால் முடுக்கம் எப்படி மாறும்?"
+      },
+      "hi": {
+        "definition": "स्थिर द्रव्यमान के लिए कुल बल = द्रव्यमान × त्वरण। त्वरण की दिशा कुल बल की दिशा होती है।",
+        "example": "एक जैसे धक्के से खाली गाड़ी का त्वरण भरी गाड़ी से अधिक होगा।",
+        "other_example": "उसी गेंद पर ज़ोर की किक से संपर्क के दौरान अधिक त्वरण होता है।",
+        "follow_up": "समान बल भारी गाड़ी पर लगे तो त्वरण कैसे बदलेगा?"
+      }
+    },
+    "aliases": [
+      "second law",
+      "2nd law",
+      "இரண்டாம் விதி",
+      "दूसरा नियम",
+      "dusra niyam",
+      "f=ma",
+      "f = ma"
+    ],
+    "model": "For an object of constant mass, net force equals mass multiplied by acceleration. Acceleration points in the direction of the net force.",
+    "revision": "Compare the acceleration of a full trolley and an empty trolley under the same push.",
+    "rubric": [
+      {
+        "weight": 50,
+        "concept": "Net force equals mass times acceleration",
+        "pattern": "f\\s*=\\s*ma|mass.{0,12}(?:times|multiplied by|×).{0,12}acceleration|நிறை.{0,12}முடுக்கம்|द्रव्यमान.{0,12}त्वरण"
+      },
+      {
+        "weight": 25,
+        "concept": "Acceleration follows the direction of net force",
+        "pattern": "direction of (?:the )?(?:net )?force|force and acceleration.{0,18}same direction|விசையின் திசை|बल की दिशा"
+      },
+      {
+        "weight": 25,
+        "concept": "More mass means less acceleration for the same force",
+        "pattern": "(?:greater|more|heavier|higher) mass.{0,55}(?:less|smaller|lower) acceleration|heavier.{0,40}accelerates less|அதிக நிறை.{0,45}குறைந்த முடுக்கம்|अधिक द्रव्यमान.{0,40}कम त्वरण|heavier.{0,30}kam acceleration"
+      }
+    ],
+    "misconceptions": [
+      {
+        "label": "More mass gives greater acceleration under the same force",
+        "pattern": "(?:more|greater|higher) mass.{0,25}(?:more|greater|higher) acceleration|heavier.{0,20}accelerates more",
+        "conflicts_with": 2
+      }
+    ]
+  },
+  {
+    "id": "third-law",
+    "title": "Newton’s Third Law",
+    "source": "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces",
+    "terms": [
+      "force pair",
+      "equal magnitude",
+      "opposite direction",
+      "interacting objects"
+    ],
+    "lessons": {
+      "en": {
+        "definition": "When one object exerts a force on a second object, the second object exerts an equal force in the opposite direction on the first. The two forces act on different objects.",
+        "example": "Push a wall with your hand. The wall pushes your hand back with an equal force. The wall and your hand each experience one of the two forces.",
+        "other_example": "A swimmer pushes water backward. The water pushes the swimmer forward with an equal force.",
+        "follow_up": "When you push a wall, what force does the wall exert on you?"
+      },
+      "ta": {
+        "definition": "Newton’s third law படி, ஒவ்வொரு action-க்கும் equal and opposite reaction இருக்கும். நீ ஒரு சுவரைத் தள்ளும்போது, அந்தச் சுவரும் உன்னை எதிர்திசையில் சமமான விசையுடன் தள்ளும்.",
+        "example": "கையால் சுவரைத் தள்ளு. சுவரும் உன் கையை எதிர்திசையில் சமமான விசையுடன் தள்ளும்.",
+        "other_example": "நீந்துபவர் நீரைப் பின்னால் தள்ளுகிறார். நீர் அவரைச் சம விசையுடன் முன்னால் தள்ளுகிறது.",
+        "follow_up": "நீ ஒரு wall-ஐ push பண்ணும்போது என்ன நடக்கும்?"
+      },
+      "hi": {
+        "definition": "जब एक वस्तु दूसरी वस्तु पर बल लगाती है, तो दूसरी वस्तु पहली पर बराबर परिमाण का बल विपरीत दिशा में लगाती है। दोनों बल अलग-अलग वस्तुओं पर लगते हैं।",
+        "example": "हाथ से दीवार को धक्का दो। दीवार भी तुम्हारे हाथ पर बराबर बल विपरीत दिशा में लगाती है।",
+        "other_example": "तैराक पानी को पीछे धकेलता है और पानी उसे बराबर बल से आगे धकेलता है।",
+        "follow_up": "जब तुम दीवार को धक्का देते हो, तो दीवार तुम पर कैसा बल लगाती है?"
+      }
+    },
+    "aliases": [
+      "third law",
+      "3rd law",
+      "மூன்றாம் விதி",
+      "तीसरा नियम",
+      "teesra niyam",
+      "equal and opposite reaction"
+    ],
+    "model": "When one object applies a force to another object, the second object applies an equal force in the opposite direction.",
+    "revision": "Draw one arrow on each interacting object. Label the magnitude and direction of each force.",
+    "rubric": [
+      {
+        "weight": 25,
+        "concept": "Identifies two interacting forces",
+        "pattern": "(?:action|action force).{0,42}reaction|(?:i|you|we|hand).{0,15}(?:push|exert).{0,18}wall.{0,44}(?:push(?:es)? back|pushes|exerts)|first object.{0,60}second object.{0,45}(?:applies|exerts)|வினை.{0,26}எதிர்வினை|क्रिया.{0,25}प्रतिक्रिया|dhakka.{0,40}wapas"
+      },
+      {
+        "weight": 25,
+        "concept": "Recognises equal magnitude",
+        "pattern": "\\bequal(?:ly)?\\b|same (?:force|magnitude|size|strength)|சமமான(?: விசை| அளவு)?|சம அளவு|சம விசை|बराबर(?: बल)?|समान परिमाण|\\bbarabar\\b|utna hi force"
+      },
+      {
+        "weight": 25,
+        "concept": "Recognises opposite directions",
+        "pattern": "opposite(?: direction(?:s)?)?|reverse direction|எதிர்\\s?திசை|எதிர்த்திசை|विपरीत(?: दिशा)?|उलटी(?: दिशा)?|ulti direction"
+      },
+      {
+        "weight": 25,
+        "concept": "Recognises that forces act on different objects",
+        "pattern": "different (?:interacting )?(?:objects|bodies)|one (?:force )?(?:on|acts on) each|each (?:body|object) experiences|வெவ்வேறு.{0,12}பொருள்|வேறு.{0,12}பொருள்|अलग.{0,16}(?:वस्तु|पिंड)|alag (?:objects|bodies)"
+      }
+    ],
+    "misconceptions": [
+      {
+        "label": "Both forces act on the same object",
+        "pattern": "(?:same|one) (?:object|body)|ஒரே.{0,12}பொருள்|एक ही वस्तु",
+        "conflicts_with": 3
+      },
+      {
+        "label": "The forces have unequal magnitude",
+        "pattern": "unequal|not equal|(?:larger|stronger|greater) than|one (?:force )?is stronger|சமமில்லை|बराबर नहीं|barabar nahi",
+        "conflicts_with": 1
+      },
+      {
+        "label": "The forces point in the same direction",
+        "pattern": "same direction|ஒரே திசை|एक ही दिशा",
+        "conflicts_with": 2
+      }
+    ]
+  },
+  {
+    "id": "action-reaction",
+    "title": "Action and Reaction Forces",
+    "source": "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces",
+    "terms": [
+      "force pair",
+      "interaction",
+      "different objects"
+    ],
+    "lessons": {
+      "en": {
+        "definition": "An action–reaction pair comes from one interaction. The forces are simultaneous, equal in magnitude, opposite in direction and act on different objects.",
+        "example": "As you walk, your foot pushes the ground backward. The ground pushes your foot forward.",
+        "other_example": "In a jump, you push down on the ground and the ground pushes up on you.",
+        "follow_up": "When you push a wall, what force does the wall exert on you?"
+      },
+      "ta": {
+        "definition": "வினை–எதிர்வினை விசைகள் ஒரே இடைவினையிலிருந்து ஒரே நேரத்தில் தோன்றுகின்றன. அவை சம அளவிலும் எதிர்திசையிலும் வெவ்வேறு பொருள்களில் செயல்படுகின்றன.",
+        "example": "நடக்கும்போது கால் தரையைப் பின்னோக்கித் தள்ளும். தரை காலை முன்னோக்கித் தள்ளும்.",
+        "other_example": "குதிக்கும்போது நீ தரையைக் கீழ்நோக்கித் தள்ளுகிறாய்; தரை உன்னை மேல்நோக்கித் தள்ளுகிறது.",
+        "follow_up": "நீ ஒரு wall-ஐ push பண்ணும்போது என்ன நடக்கும்?"
+      },
+      "hi": {
+        "definition": "क्रिया–प्रतिक्रिया बल एक ही परस्पर क्रिया से एक साथ लगते हैं। वे बराबर, विपरीत और अलग वस्तुओं पर लगते हैं।",
+        "example": "चलते समय पाँव ज़मीन को पीछे धकेलता है और ज़मीन पाँव को आगे धकेलती है।",
+        "other_example": "कूदते समय तुम ज़मीन पर नीचे की ओर बल लगाते हो और ज़मीन तुम्हें ऊपर धकेलती है।",
+        "follow_up": "जब तुम दीवार को धक्का देते हो, तो दीवार तुम पर कैसा बल लगाती है?"
+      }
+    },
+    "aliases": [
+      "action and reaction",
+      "action reaction",
+      "force pair",
+      "வினை எதிர்வினை",
+      "क्रिया प्रतिक्रिया"
+    ],
+    "model": "When one object applies a force to another object, the second object applies an equal force in the opposite direction.",
+    "revision": "Draw one arrow on each interacting object. Label the magnitude and direction of each force.",
+    "rubric": [
+      {
+        "weight": 25,
+        "concept": "Identifies two interacting forces",
+        "pattern": "(?:action|action force).{0,42}reaction|(?:i|you|we|hand).{0,15}(?:push|exert).{0,18}wall.{0,44}(?:push(?:es)? back|pushes|exerts)|first object.{0,60}second object.{0,45}(?:applies|exerts)|வினை.{0,26}எதிர்வினை|क्रिया.{0,25}प्रतिक्रिया|dhakka.{0,40}wapas"
+      },
+      {
+        "weight": 25,
+        "concept": "Recognises equal magnitude",
+        "pattern": "\\bequal(?:ly)?\\b|same (?:force|magnitude|size|strength)|சமமான(?: விசை| அளவு)?|சம அளவு|சம விசை|बराबर(?: बल)?|समान परिमाण|\\bbarabar\\b|utna hi force"
+      },
+      {
+        "weight": 25,
+        "concept": "Recognises opposite directions",
+        "pattern": "opposite(?: direction(?:s)?)?|reverse direction|எதிர்\\s?திசை|எதிர்த்திசை|विपरीत(?: दिशा)?|उलटी(?: दिशा)?|ulti direction"
+      },
+      {
+        "weight": 25,
+        "concept": "Recognises that forces act on different objects",
+        "pattern": "different (?:interacting )?(?:objects|bodies)|one (?:force )?(?:on|acts on) each|each (?:body|object) experiences|வெவ்வேறு.{0,12}பொருள்|வேறு.{0,12}பொருள்|अलग.{0,16}(?:वस्तु|पिंड)|alag (?:objects|bodies)"
+      }
+    ],
+    "misconceptions": [
+      {
+        "label": "Both forces act on the same object",
+        "pattern": "(?:same|one) (?:object|body)|ஒரே.{0,12}பொருள்|एक ही वस्तु",
+        "conflicts_with": 3
+      },
+      {
+        "label": "The forces have unequal magnitude",
+        "pattern": "unequal|not equal|(?:larger|stronger|greater) than|one (?:force )?is stronger|சமமில்லை|बराबर नहीं|barabar nahi",
+        "conflicts_with": 1
+      },
+      {
+        "label": "The forces point in the same direction",
+        "pattern": "same direction|ஒரே திசை|एक ही दिशा",
+        "conflicts_with": 2
+      }
+    ]
+  },
+  {
+    "id": "force",
+    "title": "Force",
+    "source": "https://openstax.org/books/college-physics-2e/pages/4-1-development-of-force-concept",
+    "terms": [
+      "push",
+      "pull",
+      "net force",
+      "direction"
+    ],
+    "lessons": {
+      "en": {
+        "definition": "A force is a push or a pull. It has magnitude and direction. A nonzero net force changes velocity.",
+        "example": "You pull on a drawer handle to open it. Your pull has a magnitude and points toward you.",
+        "other_example": "Pushing a shopping trolley forward with a net force changes its velocity.",
+        "follow_up": "What is a force, and what can a nonzero net force change?"
+      },
+      "ta": {
+        "definition": "விசை என்பது தள்ளுதல் அல்லது இழுத்தல். அதற்கு அளவும் திசையும் உள்ளன. நிகர விசை பூஜ்யம் இல்லையெனில் திசைவேகம் மாறும்.",
+        "example": "இழுப்பறைக் கைப்பிடியை உன்னை நோக்கி இழுக்கிறாய்.",
+        "other_example": "வண்டியை முன்னால் தள்ளும் நிகர விசை அதன் திசைவேகத்தை மாற்றும்.",
+        "follow_up": "விசை என்றால் என்ன? பூஜ்யமல்லாத நிகர விசை எதை மாற்றும்?"
+      },
+      "hi": {
+        "definition": "बल धक्का या खिंचाव है। उसका परिमाण और दिशा होती है। अशून्य कुल बल वेग बदलता है।",
+        "example": "दराज़ का हैंडल अपनी ओर खींचने से उस पर बल लगता है।",
+        "other_example": "ट्रॉली को आगे धकेलने वाला कुल बल उसका वेग बदलता है।",
+        "follow_up": "बल क्या है और अशून्य कुल बल क्या बदल सकता है?"
+      }
+    },
+    "aliases": [
+      "force",
+      "forces",
+      "விசை",
+      "बल",
+      "bal"
+    ],
+    "model": "A force is a push or a pull. It has magnitude and direction. A nonzero net force changes velocity.",
+    "revision": "Compare pushing a drawer shut and pulling it open.",
+    "rubric": [
+      {
+        "weight": 45,
+        "concept": "Force is a push or pull",
+        "pattern": "push|pull|தள்ளு|இழு|धक्का|खींच"
+      },
+      {
+        "weight": 30,
+        "concept": "A nonzero net force changes motion",
+        "pattern": "change.{0,14}(?:motion|velocity|speed)|accelerat|திசைவேகம் மாறும்|वेग बदल"
+      },
+      {
+        "weight": 25,
+        "concept": "Force has magnitude and direction",
+        "pattern": "magnitude.{0,28}direction|direction.{0,28}magnitude|அளவு.{0,16}திசை|परिमाण.{0,16}दिशा"
+      }
+    ],
+    "misconceptions": [
+      {
+        "label": "Balanced forces must change velocity",
+        "pattern": "balanced forces (?:must |always )?(?:change velocity|accelerate)",
+        "conflicts_with": 1
+      }
+    ]
+  },
+  {
+    "id": "mass",
+    "title": "Mass",
+    "source": "https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia",
+    "terms": [
+      "mass",
+      "kilogram",
+      "weight",
+      "inertia"
+    ],
+    "lessons": {
+      "en": {
+        "definition": "Mass measures resistance to acceleration and is measured in kilograms. Weight is the gravitational force on an object.",
+        "example": "A bag has the same mass on Earth and the Moon. Its weight is smaller on the Moon.",
+        "other_example": "A suitcase has the same mass at sea level and on a mountain, although its weight changes slightly.",
+        "follow_up": "What happens to mass and weight when you take a bag to the Moon?"
+      },
+      "ta": {
+        "definition": "நிறை முடுக்கத்துக்கு உள்ள எதிர்ப்பைக் குறிக்கும். அதன் அலகு கிலோகிராம். எடை என்பது பொருளின் மீது செயல்படும் ஈர்ப்பு விசை.",
+        "example": "நிலவில் ஒரு பையின் எடை குறையும்; அதன் நிறை மாறாது.",
+        "other_example": "கடல் மட்டத்திலும் மலையிலும் பெட்டியின் நிறை மாறாது; அதன் எடை சிறிது மாறும்.",
+        "follow_up": "ஒரு பையை நிலவிற்கு எடுத்துச் சென்றால் நிறையும் எடையும் என்ன ஆகும்?"
+      },
+      "hi": {
+        "definition": "द्रव्यमान त्वरण के विरोध का माप है। इसकी इकाई किलोग्राम है। भार वस्तु पर लगने वाला गुरुत्वीय बल है।",
+        "example": "चाँद पर बैग का भार कम होगा और उसका द्रव्यमान वही रहेगा।",
+        "other_example": "समुद्र तल और पहाड़ पर सूटकेस का द्रव्यमान समान रहता है, भले ही भार थोड़ा बदलता है।",
+        "follow_up": "बैग चाँद पर ले जाने पर द्रव्यमान और भार का क्या होगा?"
+      }
+    },
+    "aliases": [
+      "mass",
+      "நிறை",
+      "द्रव्यमान",
+      "dravyamaan"
+    ],
+    "model": "Mass measures resistance to acceleration and is measured in kilograms. Weight is the gravitational force on an object.",
+    "revision": "Distinguish an object’s mass in kilograms from its weight in newtons.",
+    "rubric": [
+      {
+        "weight": 40,
+        "concept": "Mass stays the same",
+        "pattern": "mass.{0,22}(?:same|unchanged|constant)|நிறை மாறாது|द्रव्यमान वही"
+      },
+      {
+        "weight": 35,
+        "concept": "Weight is lower on the Moon",
+        "pattern": "weight.{0,25}(?:falls|lower|less|decreases|reduced)|எடை குறையும்|भार कम"
+      },
+      {
+        "weight": 25,
+        "concept": "Mass is measured in kilograms or differs from weight",
+        "pattern": "kilograms?|\\bkg\\b|different from weight|gravitational force|கிலோகிராம்|किलोग्राम"
+      }
+    ],
+    "misconceptions": [
+      {
+        "label": "Mass and weight are the same",
+        "pattern": "mass (?:equals|is the same as) weight|நிறையும் எடையும் ஒன்றே|द्रव्यमान और भार एक ही",
+        "conflicts_with": 0
+      }
+    ]
+  },
+  {
+    "id": "acceleration",
+    "title": "Acceleration",
+    "source": "https://openstax.org/books/college-physics-2e/pages/2-4-acceleration",
+    "terms": [
+      "velocity",
+      "change in direction",
+      "time"
+    ],
+    "lessons": {
+      "en": {
+        "definition": "Acceleration is the change in velocity per unit time. A change in speed, direction, or both changes velocity.",
+        "example": "A bicycle turning at steady speed is accelerating because its direction changes.",
+        "other_example": "When a bus slows down along a straight road, its acceleration points opposite to its velocity.",
+        "follow_up": "Can you accelerate by turning at the same speed? Explain."
+      },
+      "ta": {
+        "definition": "முடுக்கம் என்பது ஓர் அலகு நேரத்தில் திசைவேகத்தில் ஏற்படும் மாற்றம். வேகமோ திசையோ மாறினால் திசைவேகம் மாறும்.",
+        "example": "மாறாத வேகத்தில் செல்லும் சைக்கிள் திரும்பும்போது திசை மாறுவதால் முடுக்கம் உண்டு.",
+        "other_example": "நேர்ச் சாலையில் பேருந்து மெதுவாகும்போது, அதன் முடுக்கம் திசைவேகத்துக்கு எதிர்த்திசையில் இருக்கும்.",
+        "follow_up": "அதே வேகத்தில் திரும்பும்போது முடுக்கம் உண்டா? விளக்கு."
+      },
+      "hi": {
+        "definition": "त्वरण प्रति इकाई समय वेग में परिवर्तन है। चाल या दिशा में परिवर्तन से वेग बदलता है।",
+        "example": "समान चाल पर मुड़ती साइकिल का त्वरण होता है क्योंकि दिशा बदलती है।",
+        "other_example": "सीधी सड़क पर बस धीमी हो तो त्वरण उसके वेग के विपरीत होता है।",
+        "follow_up": "समान चाल पर मुड़ने से त्वरण होगा? समझाओ।"
+      }
+    },
+    "aliases": [
+      "acceleration",
+      "முடுக்கம்",
+      "त्वरण",
+      "tvaran"
+    ],
+    "model": "Acceleration is the change in velocity per unit time. A change in speed, direction, or both changes velocity.",
+    "revision": "Think of a bicycle moving around a curve at steady speed.",
+    "rubric": [
+      {
+        "weight": 50,
+        "concept": "Velocity changes when direction changes",
+        "pattern": "direction (?:can )?changes?|change.{0,12}direction|திசை மாறு|दिशा बदल"
+      },
+      {
+        "weight": 30,
+        "concept": "Acceleration is a change in velocity over time",
+        "pattern": "velocity.{0,18}(?:per|over|divided by).{0,14}time|வேக.{0,18}நேரம்|वेग.{0,22}समय"
+      },
+      {
+        "weight": 20,
+        "concept": "Turning can accelerate even at constant speed",
+        "pattern": "same speed|constant speed|steady speed|மாறாத வேக|समान चाल"
+      }
+    ],
+    "misconceptions": [
+      {
+        "label": "Acceleration only means speeding up",
+        "pattern": "only.{0,14}speed(?:ing)? up|cannot accelerate at constant speed",
+        "conflicts_with": 0
+      }
+    ]
+  },
+  {
+    "id": "momentum",
+    "title": "Momentum",
+    "source": "https://openstax.org/books/college-physics-2e/pages/8-1-linear-momentum-and-force",
+    "terms": [
+      "linear momentum",
+      "mass",
+      "velocity"
+    ],
+    "lessons": {
+      "en": {
+        "definition": "Linear momentum is mass multiplied by velocity. It points in the same direction as velocity.",
+        "example": "A full trolley has more momentum than an empty trolley travelling at the same velocity.",
+        "other_example": "At the same velocity, a bowling ball has more momentum than a tennis ball.",
+        "follow_up": "Which trolley has more momentum at equal velocity? Why?"
+      },
+      "ta": {
+        "definition": "நேர்கோட்டு உந்தம் = நிறை × திசைவேகம். உந்தம் திசைவேகத்தின் திசையில் இருக்கும்.",
+        "example": "ஒரே திசைவேகத்தில் நிறைந்த வண்டியின் உந்தம் காலி வண்டியைவிட அதிகம்.",
+        "other_example": "ஒரே திசைவேகத்தில் டென்னிஸ் பந்தைவிட கனமான பந்துக்கு அதிக உந்தம் உண்டு.",
+        "follow_up": "ஒரே திசைவேகத்தில் எந்த வண்டிக்கு அதிக உந்தம்? ஏன்?"
+      },
+      "hi": {
+        "definition": "रैखिक संवेग = द्रव्यमान × वेग। संवेग की दिशा वेग की दिशा होती है।",
+        "example": "समान वेग पर भरी गाड़ी का संवेग खाली गाड़ी से अधिक है।",
+        "other_example": "समान वेग पर भारी गेंद का संवेग टेनिस की गेंद से अधिक है।",
+        "follow_up": "समान वेग पर किस गाड़ी का संवेग अधिक है? क्यों?"
+      }
+    },
+    "aliases": [
+      "momentum",
+      "உந்தம்",
+      "संवेग",
+      "sanveg"
+    ],
+    "model": "Linear momentum is mass multiplied by velocity. It points in the same direction as velocity.",
+    "revision": "Use p = mv to compare a loaded trolley with an empty one.",
+    "rubric": [
+      {
+        "weight": 55,
+        "concept": "Momentum is mass times velocity",
+        "pattern": "p\\s*=\\s*mv|mass.{0,14}(?:times|×|multiplied by).{0,12}velocity|நிறை.{0,14}திசைவேகம்|द्रव्यमान.{0,14}वेग"
+      },
+      {
+        "weight": 45,
+        "concept": "More mass means more momentum at equal velocity",
+        "pattern": "heavier|loaded|greater mass|heavier trolley|நிறைந்த|भारी"
+      }
+    ],
+    "misconceptions": [
+      {
+        "label": "Momentum depends only on speed",
+        "pattern": "(?:only|just) (?:on )?speed|depends only on velocity",
+        "conflicts_with": 0
+      }
+    ]
+  },
+  {
+    "id": "inertia",
+    "title": "Inertia",
+    "source": "https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia",
+    "terms": [
+      "inertia",
+      "mass",
+      "change in motion"
+    ],
+    "lessons": {
+      "en": {
+        "definition": "Inertia is the tendency of an object to resist changes in its velocity. Objects with greater mass have greater inertia.",
+        "example": "A loaded shopping trolley takes more force to start moving as quickly as an empty trolley.",
+        "other_example": "When a train starts moving, passengers tend to remain at rest for a moment.",
+        "follow_up": "Why is a full trolley harder to start moving than an empty trolley?"
+      },
+      "ta": {
+        "definition": "நிலைமம் என்பது திசைவேக மாற்றத்தை எதிர்க்கும் பொருளின் தன்மை. அதிக நிறையுள்ள பொருளுக்கு அதிக நிலைமம் உண்டு.",
+        "example": "காலி வண்டியைப் போல விரைவில் நகர்த்த, நிறைந்த வண்டிக்கு அதிக விசை தேவை.",
+        "other_example": "ரயில் நகரத் தொடங்கும்போது பயணிகளின் உடல் சிறிது நேரம் ஓய்வில் இருக்க முயலும்.",
+        "follow_up": "காலி வண்டியைவிட நிறைந்த வண்டியை நகர்த்தத் தொடங்குவது ஏன் கடினம்?"
+      },
+      "hi": {
+        "definition": "जड़त्व किसी वस्तु की अपने वेग में बदलाव का विरोध करने की प्रवृत्ति है। अधिक द्रव्यमान वाली वस्तु का जड़त्व अधिक होता है।",
+        "example": "भरी ट्रॉली को खाली ट्रॉली जितनी जल्दी चलाने के लिए अधिक बल चाहिए।",
+        "other_example": "रेलगाड़ी चलना शुरू करे तो यात्रियों के शरीर कुछ क्षण स्थिर रहने की प्रवृत्ति रखते हैं।",
+        "follow_up": "खाली ट्रॉली के मुकाबले भरी ट्रॉली को चलाना क्यों कठिन है?"
+      }
+    },
+    "aliases": [
+      "inertia",
+      "நிலைமம்",
+      "जड़त्व",
+      "jadatva"
+    ],
+    "model": "Inertia is the tendency of an object to resist changes in its velocity. Objects with greater mass have greater inertia.",
+    "revision": "Explain how greater mass affects changes in a trolley’s velocity.",
+    "rubric": [
+      {
+        "weight": 55,
+        "concept": "Inertia resists changes in motion",
+        "pattern": "resist.{0,24}change|tend.{0,12}stay|மாற்றத்தை எதிர்க்கும்|बदलाव का विरोध"
+      },
+      {
+        "weight": 45,
+        "concept": "Greater mass means greater inertia",
+        "pattern": "(?:more|greater|higher) mass|heavier|அதிக நிறை|अधिक द्रव्यमान"
+      }
+    ],
+    "misconceptions": [
+      {
+        "label": "Inertia is a force",
+        "pattern": "inertia is (?:a )?force|जड़त्व एक बल",
+        "conflicts_with": 0
+      }
+    ]
+  }
+]
